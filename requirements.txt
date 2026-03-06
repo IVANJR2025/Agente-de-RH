@@ -1,0 +1,30 @@
+# Agente de RH - RAG com LangChain
+# ================================
+
+# Framework Web
+streamlit>=1.28.0
+
+# LangChain - Core e OpenAI
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+langchain-core>=0.1.0
+langchain-text-splitters>=0.0.1
+
+# Vector Store
+chromadb>=0.4.22
+
+# Document Loaders
+pypdf>=3.17.0
+
+# Variáveis de ambiente
+python-dotenv>=1.0.0
+
+# OpenAI (para embeddings e LLM)
+openai>=1.12.0
+
+# Geração de PDFs de exemplo
+reportlab>=4.0.0
+
+# Geração de PDFs de exemplo
+reportlab>=4.0.0
